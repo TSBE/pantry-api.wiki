@@ -59,3 +59,55 @@ Answer: StorageLocation
 '/storage-locations/:id'
 // Deletes an existing storage location from the database for the logged in user.
 ```
+
+### Account
+
+```javascript
+[GET]
+'/accounts/me'
+// Gets the account for the logged in user.
+```
+
+```javascript
+[PUT]
+'/accounts/me'
+Answer: User
+// Writes the accoount from the logged in user into the database if not yet done so and returns the account.
+```
+
+```javascript
+[DELETE]
+'/accounts/me'
+// Deletes an existing account from the database for the logged in user.
+```
+
+### Device
+
+```javascript
+[GET]
+'/devices'
+Answer: Device[]
+// Gets all devices for the logged in user.
+```
+
+```javascript
+[POST]
+'/devices'
+Body: Device
+Answer: Device
+// Creates a new device in the database for the logged in user and returns the newly created model.
+```
+
+```javascript
+[PUT]
+'/devices/:id'
+Body: Device
+Answer: Device
+// Updates an existing device in the database for the logged in user and returns the updated model.
+```
+
+```javascript
+[DELETE]
+'/devices/:id'
+// Deletes an existing device from the database for the logged in user.
+```
