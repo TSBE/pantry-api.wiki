@@ -20,14 +20,6 @@ Answer: Account
 // Deletes an existing account from the database for the logged in user.
 ```
 
-```javascript
-[POST]
-'/accounts/me/invite'
-Body: Invite
-Answer: Invite
-// Invite other accoount to houshold.
-```
-
 ### Device
 
 ```javascript
@@ -150,4 +142,41 @@ Answer: StorageLocation
 [DELETE]
 '/storage-locations/:id'
 // Deletes an existing storage location from the database for the logged in user.
+```
+
+### Invitation
+
+```javascript
+[GET]
+'/invitations'
+Answer: Invitation[]
+// Gets the invitations for the logged in user.
+```
+
+```javascript
+[POST]
+'/invitations'
+Body: Invitation
+Answer: Invitation
+// Creates a new invitation in the database for the logged in user and returns the newly created model.
+```
+
+```javascript
+[POST]
+'/invitations/me/{guid}/accept'
+// Accept the Invitation.
+```
+
+```javascript
+[POST]
+'/invitations/me/{guid}/decline'
+// Decline the Invitation.
+```
+
+Delete is not part of the proof of concept.
+
+```javascript
+[DELETE]
+'/invitations/{guid}'
+// Deletes an existing invitation from the database for the logged in user.
 ```
