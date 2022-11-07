@@ -1,3 +1,95 @@
+### Account
+
+```javascript
+[GET]
+'/accounts/me'
+Answer: Account
+// Gets the account for the logged in user.
+```
+
+```javascript
+[PUT]
+'/accounts/me'
+Answer: Account
+// Writes the accoount from the logged in user into the database if not yet done so and returns the account.
+```
+
+```javascript
+[DELETE]
+'/accounts/me'
+// Deletes an existing account from the database for the logged in user.
+```
+
+```javascript
+[POST]
+'/accounts/me/invite'
+Body: Invite
+Answer: Invite
+// Invite other accoount to houshold.
+```
+
+### Device
+
+```javascript
+[GET]
+'/devices'
+Answer: Device[]
+// Gets all devices for the logged in user.
+```
+
+```javascript
+[POST]
+'/devices'
+Body: Device
+Answer: Device
+// Creates a new device in the database for the logged in user and returns the newly created model.
+```
+
+```javascript
+[PUT]
+'/devices/:id'
+Body: Device
+Answer: Device
+// Updates an existing device in the database for the logged in user and returns the updated model.
+```
+
+```javascript
+[DELETE]
+'/devices/:id'
+// Deletes an existing device from the database for the logged in user.
+```
+
+### Household
+
+```javascript
+[GET]
+'/households/my'
+Answer: Household
+// Gets household for the logged in user.
+```
+
+```javascript
+[POST]
+'/households'
+Body: Household
+Answer: Household
+// Creates a new household in the database for the logged in user and returns the newly created model.
+```
+
+```javascript
+[PUT]
+'/households/me'
+Body: Household
+Answer: Household
+// Updates an existing household in the database for the logged in user and returns the updated model.
+```
+
+```javascript
+[DELETE]
+'/households/my'
+// Deletes an existing household from the database for the logged in user.
+```
+
 ### Article
 
 ```javascript
@@ -58,56 +150,4 @@ Answer: StorageLocation
 [DELETE]
 '/storage-locations/:id'
 // Deletes an existing storage location from the database for the logged in user.
-```
-
-### Account
-
-```javascript
-[GET]
-'/accounts/me'
-// Gets the account for the logged in user.
-```
-
-```javascript
-[PUT]
-'/accounts/me'
-Answer: User
-// Writes the accoount from the logged in user into the database if not yet done so and returns the account.
-```
-
-```javascript
-[DELETE]
-'/accounts/me'
-// Deletes an existing account from the database for the logged in user.
-```
-
-### Device
-
-```javascript
-[GET]
-'/devices'
-Answer: Device[]
-// Gets all devices for the logged in user.
-```
-
-```javascript
-[POST]
-'/devices'
-Body: Device
-Answer: Device
-// Creates a new device in the database for the logged in user and returns the newly created model.
-```
-
-```javascript
-[PUT]
-'/devices/:id'
-Body: Device
-Answer: Device
-// Updates an existing device in the database for the logged in user and returns the updated model.
-```
-
-```javascript
-[DELETE]
-'/devices/:id'
-// Deletes an existing device from the database for the logged in user.
 ```
