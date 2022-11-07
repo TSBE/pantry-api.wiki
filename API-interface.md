@@ -163,13 +163,13 @@ Answer: Invitation
 
 ```javascript
 [POST]
-'/invitations/me/{guid}/accept'
+'/invitations/{guid}/accept'
 // Accept the Invitation.
 ```
 
 ```javascript
 [POST]
-'/invitations/me/{guid}/decline'
+'/invitations/{guid}/decline'
 // Decline the Invitation.
 ```
 
