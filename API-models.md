@@ -120,7 +120,7 @@ public class Invitation
     // The creator of the invitation.
     public Account Creator { get; set; }
     // Invitation valid until.
-    public Account ValidUntilDate { get; set; }
+    public DateTime ValidUntilDate { get; set; }
     // The household to which this invitation belongs.
     public Household Household { get; set; }
 }
