@@ -75,7 +75,7 @@ Body: Household
 Answer: Household
 // Updates an existing household in the database for the logged in user and returns the updated model.
 ```
-
+Delete is not part of the proof of concept.
 ```javascript
 [DELETE]
 '/households/my'
