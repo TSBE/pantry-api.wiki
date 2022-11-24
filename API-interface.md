@@ -67,10 +67,10 @@ Body: Household
 Answer: Household
 // Creates a new household in the database for the logged in user and returns the newly created model.
 ```
-
+Put is not part of the proof of concept.
 ```javascript
 [PUT]
-'/households/me'
+'/households/my'
 Body: Household
 Answer: Household
 // Updates an existing household in the database for the logged in user and returns the updated model.
