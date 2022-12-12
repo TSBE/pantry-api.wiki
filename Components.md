@@ -43,6 +43,6 @@ Für die Datenhaltung wird auf eine SQL-Datenbank gesetzt. Spezifischer wird [Po
 
 ### <img src="https://avatars.githubusercontent.com/u/2824157?s=200&v=4" alt="auth0 logo" width="50px" /> Login - Auth0
 
-Für die Integration von Auth0 in unserem Backend wird auf [Auth0.AspNetCore.Authentication](https://www.nuget.org/packages/Auth0.AspNetCore.Authentication) gesetzt.
+Für die Integration von Auth0 in unserem Backend wird auf [Microsoft.AspNetCore.Authentication.JwtBearer](https://www.nuget.org/packages/Microsoft.AspNetCore.Authentication.JwtBearer) gesetzt.
 
 ----
