@@ -1,5 +1,3 @@
-# External APIs
-
 ## Open food facts
 
 Ist eine Datenbank die Fakten über Nahrungsmittel sammelt. Die Daten stammen von diversen Benutzern, die dies freiwillig erfassen.
